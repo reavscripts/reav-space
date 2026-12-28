@@ -1,11 +1,15 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "npm run build",
-  "outputDirectory": "dist",
-  "trailingSlash": true,
+  "buildCommand": "mkdir -p offline && printf 'Gone' > offline/404.html",
+  "outputDirectory": "offline",
+  "trailingSlash": false,
   "redirects": [
-    { "source": "/index.html", "destination": "/", "permanent": true },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "www.reav.website" }], "destination": "https://reav.website/:path*", "permanent": true }
+    {
+      "source": "/discord",
+      "destination": "https://discord.gg/8Fxnd74Eyq",
+      "permanent": false
+    }
   ]
 }
+
